@@ -2,7 +2,7 @@
   "name": "dispatch",
   "description": "The Dispatch.foo plugin: work from a Dispatch task board from Claude Code.",
   "owner": {
-    "name": "Wyat Soule",
+    "name": "Riffle Works LLC",
     "email": "hello@dispatch.foo"
   },
   "plugins": [
